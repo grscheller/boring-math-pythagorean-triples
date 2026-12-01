@@ -4,7 +4,7 @@ build-backend = "flit_core.buildapi"
 
 [project]
 name = "boring-math-pythagorean-triples"
-version = "0.9.0"
+version = "5.0.0"
 description = "Generating and analyzing Pythagorean triples."
 readme = "README.md"
 requires-python = ">=3.14"  # floor: PEP 649/749 deferred annotations — class-level self-reference NameErrors on <3.14
@@ -27,9 +27,7 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "pythonic-fp.circulararray>=6.1.1",
-  "pythonic-fp.fptools>=5.4.0",
-  "boring-math-number-theory>=2.0.3",
+  "boring-math-number-theory>=5.0.0,<6",
 ]
 
 [project.scripts]
@@ -37,7 +35,7 @@ pythag3 = "boring_math.pythagorean_triples.cli.pythag3_cli:pythag3"
 
 [project.urls]
 Changelog = "https://github.com/grscheller/boring-math-pythagorean-triples/blob/main/CHANGELOG.md"
-Documentation ="https://grscheller.github.io/boring-math-pythagorean-triples/release/html/"
+Documentation = "https://grscheller.github.io/boring-math-pythagorean-triples"
 Homepage = "https://grscheller.github.io/boring-math/"
 Source = "https://github.com/grscheller/boring-math-pythagorean-triples"
 
