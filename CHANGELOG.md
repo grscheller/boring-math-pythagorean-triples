@@ -14,14 +14,45 @@ See [Semantic Versioning 2.0.0](https://semver.org).
 
 ## Releases and other important milestones
 
+### Version 5.0.0 - PyPI release date 2026-12-01
+
+Part of the coordinated boring-math 5.0.0 PyPI release. Start of a
+new rolling release series capped at `>=5.0,<6`. No API changes.
+
+- requires Python 3.14+, PEP 649/749 deferred annotations
+- dependency capped: boring-math-number-theory `>=5.0,<6`;
+  dropped unused `pythonic-fp-circulararray` and
+  `pythonic-fp-fptools`
+- docstrings brought to the current Sphinx standard
+- docs now built like the Pythonic FP projects: current and
+  previous PyPI releases published on GH-Pages
+
+Also removed `CHANGELOG.rst`. This will break some PyPI CHANGELOG
+links for previous releases.
+
+### Version 0.8.3 - PyPI release date 2025-10-09
+
+Prepared for Sphinx documentation.
+
+- removed `from __future__ import annotations` imports
+- fixed bug in the `pythag3` CLI, module renamed
+  `cli/pythag3.py` -> `cli/pythag3_cli.py`
+- docstrings updated after Sphinx/Furo feedback
+
+### Version 0.8.2 - PyPI release date 2025-08-04
+
+- Fixed `pythag3` console script entry point, still referenced
+  the old `bm` namespace
+
+### Version 0.8.1 - PyPI release date 2025-08-04
+
+- Fixed dependency name, `bm.integer-math` ->
+  `boring-math-integer-math`
+
 ### Version 0.8.0 - PyPI release date 2025-08-04
 
 - Minimal coding changes. Overall infrastructure now modeled
   after pythonic-fp namespace projects.
-
-### Version 0.6.1 - PyPI release date 2025-07-14
-
-- Fixed munged CHANGELOG and Documentation links for PyPI
 
 ### Version 0.6.1 - PyPI release date 2025-07-14
 
@@ -104,5 +135,5 @@ See [Semantic Versioning 2.0.0](https://semver.org).
 
 ### Version 0.0.0.0 - commit date 2023-12-06
 
-- first commit of source code with with the old pipfile build
+- first commit of source code with the old pipfile build
   infrastructure removed.
